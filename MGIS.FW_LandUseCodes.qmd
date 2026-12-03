@@ -58,14 +58,14 @@ writexl::write_xlsx(use_codes, here(paste0("02_Data/Logs/L3_UC_LUT.",q,"_",yr,".
 dls.duplicative.terms <- c("woodland", "cranberry", "garage", "day care")
 
 # 2. - Frequent Terms without a DLS/BLA Standard Land Use Code
-in.need.of.use_code <- c("airport")
+in.need.of.use_code <- c("airport", "ranch")
 
 # 3. - Multiple Use Terms
 # List of strings common to undefined Mixed Use use codes which indicate whether or not they are ACTUALLY Mixed Use, as opposed to misclassified single use.
-mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM")
+mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM", "Combo", "Combination")
 
 # Create a secondary list of terms and symbols to indicate whether municipal specific land use codes could be mixed-use.
-td.mu.strings <- c("//,", "///", " and", " AND", " And", " with", " With", " WITH", " on", " On", " ON")
+td.mu.strings <- c("/", "\\\\", " and", " AND", " And", " with", " With", " WITH", " on", " On", " ON")
 
 # 4. - Create a list of terms to flag municipal specific land use codes with an unknown or unspecific use description.
 # Full list of "Other" and "Unknown" terms
@@ -114,6 +114,20 @@ std_uc <- use_codes |>
   ) |> 
   # Remove superfluous variables
   select(-c(muni_name, TOWN_ID))
+
+# Create a dataframe of standard use codes to append the the final use code crosswalk.
+std_uc.append <- std_uc |> 
+  mutate(
+    MUNI.USE_CODE = STD.USE_CODE,
+    MUNI.USE_DESC = STD.USE_DESC
+  ) |> 
+  relocate(
+    MUNI.USE_CODE,
+    MUNI.USE_DESC,
+    STD.USE_CODE,
+    STD.USE_DESC
+  ) |> 
+  select(-c(td_uc))
 
 # 
 od_categories <- data.frame(
@@ -856,7 +870,7 @@ amended.comp <- unmatched |>
       # Unknown
       mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == TRUE ~ "000",
       # Default Value
-      .default = "hopefully this doesn't happen"
+      .default = "UNDEFINED"
     ),
     # Generate the Standard Use Description from the 
     STD.USE_DESC = case_when(
@@ -868,7 +882,7 @@ amended.comp <- unmatched |>
       # Unknown
       mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == TRUE ~ "Other/Unknown",
       # Default Value
-      .default = "hopefully this doesn't happen."
+      .default = "UNDEFINED"
     ),
     # Municipal Multiple Use Codes may contain information about individual uses on a parcel. Capture that in a variable.
     MUNI.USE_CODE_underlying = case_when(
@@ -944,21 +958,52 @@ print(1-nrow(matched[matched$mu.flag == TRUE,])/nrow(matched))
 amended.comp <- matched |> 
   rowwise() |> 
   mutate(
-    MUNI.USE_CODE_underlying = str_sub(MUNI.USE_CODE, start = 2, end = 4),,
+    MUNI.USE_CODE_underlying = str_sub(MUNI.USE_CODE, start = 2, end = 4),
     STD.USE_CODE = case_when(
       # Assign the three-digit multiple use code to the standard code.
       mu.flag == FALSE & td.mu.flag == TRUE & uk.flag == FALSE ~ STD.USE_CODE,
       # Assign the three-digit multiple use code to the standard code.
       mu.flag == TRUE & (td.mu.flag == TRUE | td.mu.flag == FALSE) & uk.flag == FALSE ~ STD.USE_CODE,
       # Assign the three-digit single use code to multiple use codes that are actually single use codes.
-      mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == FALSE ~ MUNI.USE_CODE_underlying,
+      mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == FALSE ~ "Need a join.",
       # Assign an "Unknown Code" to codes where we do not know the code based on the municipal use code.
       mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == TRUE ~ "000",
       # uh....
-      .default = "hopefully this doesn't happen"
+      .default = "UNDEFINED"
     ),
+     # Generate the Standard Use Description from the 
+    STD.USE_DESC = case_when(
+      # Single Use
+       mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == FALSE ~ "Need a join.",
+      # Multiple Use by Conjunction, Not Unknown
+      mu.flag == FALSE & td.mu.flag == TRUE & uk.flag == FALSE ~ STD.USE_DESC,
+      # Multiple Use by Term or Conjunction, Not Unknown
+      mu.flag == TRUE & (td.mu.flag == TRUE | td.mu.flag == FALSE) & uk.flag == FALSE ~ STD.USE_DESC,
+      # Unknown
+      mu.flag == FALSE & td.mu.flag == FALSE & uk.flag == TRUE ~ "Other/Unknown",
+      # Default Value
+      .default = "UNDEFINED"
+    ),
+    muni.letter_flag = str_detect(MUNI.USE_CODE, "[A-Za-z]"),
+    std.letter_flag = str_detect(STD.USE_CODE, "[A-Za-z]"),
     xwalk_uc = str_sub(STD.USE_CODE, start = 1, end = 3)
-  ) |> 
+  ) |>
+   select(c(xwalk_uc, MUNI.USE_CODE, MUNI.USE_CODE_underlying, MUNI.USE_DESC, STD.USE_CODE, STD.USE_DESC, mu.flag, td.mu.flag, muni_name, uk.flag, other, char_count, dls.dupes, matched, initial.use_type, muni.letter_flag, std.letter_flag)) 
+
+# Pull out initial multiple use codes that turn out to be single use codes, but with a nonstandard municipal code.
+nonstd_suc <- amended.comp |> filter(muni.letter_flag == TRUE & std.letter_flag == TRUE)
+nonstd_suc.list <- nonstd_suc |> select(MUNI.USE_CODE) |> pull()
+
+# Fix the 
+amended.comp <- amended.comp |>
+  filter(muni.letter_flag == FALSE & (std.letter_flag == TRUE | std.letter_flag == FALSE)) |> 
+  left_join(unique(std_uc), by = c("STD.USE_CODE", "xwalk_uc")) |> 
+  mutate(
+    STD.USE_DESC = case_when(
+      STD.USE_DESC.x == "Need a join." ~ STD.USE_DESC.y,
+      .default = STD.USE_DESC.x
+    )
+  ) |>
    select(c(xwalk_uc, MUNI.USE_CODE, MUNI.USE_CODE_underlying, MUNI.USE_DESC, STD.USE_CODE, STD.USE_DESC, mu.flag, td.mu.flag, muni_name, uk.flag, other, char_count, dls.dupes, matched, initial.use_type))
 
 # Subsets
@@ -972,7 +1017,8 @@ subset.matched.2 <- amended.comp |>
 
 # Subset Hand Edit: Matched that are not 
 hand.edit.matched <- amended.comp |> 
-  filter(uk.flag == TRUE)
+  filter(uk.flag == TRUE) |> 
+  bind_rows(nonstd_suc)
 
 # Check: Do we have the correct number of codes at the end of this processing?
 # Threshold for acceptance: Number of codes matches exactly to original, unedited  number of codes.
@@ -1076,7 +1122,6 @@ flag.QA.cols_um <- c("Unmatched.Codes","Unmatched.Codes_pct","Unmatched.Codes.Fl
 
 # Load Initial Multiple Use Codes that were discovered to be Single Use Codes
 mu_to.su <- readRDS(here(paste0("04_Output/Internal/muni_mu_to.su.",q,"_",yr,".rds"))) |> mutate(od_uc = str_sub(xwalk_uc, start = 1, end = 1)) |> select(-c(STD.USE_CODE, STD.USE_DESC))
-
 
 # 
 for (i in as.character(1:9)) {
@@ -1261,8 +1306,6 @@ matched.kuk_tbl <- inlaw_assign(matched.kuk_tbl)
 # Matched Unknown Table
 matched.ukuk_tbl <- depr_assign(matched.ukuk_tbl)
 matched.ukuk_tbl <- inlaw_assign(matched.ukuk_tbl)
-
-
 
 #===================
 # Write fill flagging diagnostic table to 
@@ -2805,7 +2848,7 @@ dls.dupes_tbl <- read.csv(here(paste0("02_Data/Processed/DLS.Duplicates_tbl_SU_.
 # 5.2 Combine Land Use Code Crosswalks
 ```{r}
 # Combine single and mixed use crosswalks
-luc_xwalk <- bind_rows(su.matched.luc_xwalk, su.unmatched.luc_xwalk, mxu.luc_xwalk)
+luc_xwalk <- bind_rows(su.matched.luc_xwalk, su.unmatched.luc_xwalk, mxu.luc_xwalk, std_uc.append)
 # Combine Codes in Need of Review
 review_xwalk <- bind_rows(matched_ukuk_tbl, unmatched_uk_tbl, mu_uk_tbl, dls.dupes_tbl)
 ```

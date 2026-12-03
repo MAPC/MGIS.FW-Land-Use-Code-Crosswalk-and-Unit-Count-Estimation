@@ -69,7 +69,7 @@ tbl.2.umdi <- umdi.luc.xwalk |>
     n = n()
   ) |> 
   ungroup()
-# 7 broad use categories definiting the standard land use codes contained in the crosswalk.
+# 7 broad use categories defining the standard land use codes contained in the crosswalk.
 
 ########
 # UMDI Comparison Analysis
