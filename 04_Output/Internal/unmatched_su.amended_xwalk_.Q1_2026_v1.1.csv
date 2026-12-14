@@ -1,0 +1,677 @@
+"STD.USE_CODE","STD.USE_DESC","MUNI.USE_CODE","MUNI.USE_DESC","MUNI.USE_CODE_underlying","muni_name","mu.flag","td.mu.flag","uk.flag","other","char_count","matched","initial.use_type","muni.letter_flag","std.letter_flag","condo.fix_flag","STD.USE_CODE_comp","STD.USE_DESC_comp"
+"103","Mobile Home (includes mobile home park land)","110","Mobile Home Park","single use","Orange",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Dalton",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Fitchburg",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","1070","SFRACCAPT R","single use","Middleborough",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1500","MOBILE HOME PARK","single use","Middleborough",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1501","MBL HM PK MDL-94","single use","Middleborough",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1502","MBL HM PK MDL-96","single use","Middleborough",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1503","MBL HM PK MDL-01","single use","Middleborough",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1504","MBL HM PK MDL 00","single use","Middleborough",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","107","SINGLE FAM RETREAT","single use","Middleborough",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","1100","TRLR PK","single use","Carver",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","1070","Outbuilding Code same as 1060","single use","Ashburnham",NA,NA,NA,FALSE,29,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Brimfield",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","160","61-SING FAM","single use","Gloucester",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","170","61A-SING FAM","single use","Gloucester",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","180","61B-SING FAM","single use","Gloucester",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"104","Two-Family Residential","181","61B-TWO FAM","single use","Gloucester",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","182","61B-RES ACLNUD","single use","Gloucester",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Greenfield",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","113","ASSISTED-LIV","single use","Cambridge",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","199","CONDO-BLDG","single use","Cambridge",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Pepperell",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer park","single use","Dunstable",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","1131","CONDO IN APT BUILDING","single use","Newton",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","107V","Parking","single use","Newton",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","126C","Assisted Living","single use","Newton",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","126R","Assisted Living","single use","Newton",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"123","Residence Halls or Dormitories","110","Residence, multiunit","single use","Lanesborough",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","1070","SFRACCAPT R","single use","Chelmsford",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"302","Inns, Resorts, or Tourist Homes","1260","Bed & Brkf","single use","Barnstable",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","1070","Res CH61A","single use","Rutland",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer park. (state code)","single use","Warren",NA,NA,NA,FALSE,26,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","160","Single Fam MDL-01","single use","Rochester",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","170","Single Fam MDL-01","single use","Rochester",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","180","RES CH 61B REC MX","single use","Rochester",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"310","Tanks Holding Fuel and Oil Products for Retail Distribution, either Above Ground or Underground","107","Campground","single use","Fall River",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"505","Machinery, Poles, Wires, and Underground Conduits, Wires and Pipes of all Telephone and Telegraph Cos., per Comm. Of Rev","108","Previously Exempt Propery","single use","Fall River",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"953","Cemeteries (Charitable Org.)","1900","CEMETERIES","single use","Dennis",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"109","Multiple Houses on one parcel","1070","IN-LAW APT","single use","Holden",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"302","Inns, Resorts, or Tourist Homes","120C","Inn - Com","single use","Amherst",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"302","Inns, Resorts, or Tourist Homes","1200","Inn - Res","single use","Amherst",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Malden",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","107","Residential; non-conforming to normal market values throughout Northampton","single use","Northampton",NA,NA,NA,FALSE,74,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","108","Residential; co-housing complex","single use","Northampton",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","172","Condominium","single use","Brookline",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","108","CONDO","single use","Brookline",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","137","RES-PARKING","single use","Brookline",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","trailer park","single use","Ware",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","160","IMPUTED - RES 61","single use","Hamilton",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","170","IMPUTED - RES 61A","single use","Hamilton",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","108","IMPUTED - RESIDENTIAL 61B","single use","Hamilton",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"123","Residence Halls or Dormitories","137","Residence","single use","Cummington",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","108","CONDO PARKING (RES)","single use","Boston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","110","CONDO STORAGE (RES)","single use","Boston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"361","Art Galleries","115","CO-OP APARTMENT","single use","Boston",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","118","ELDERLY HOME","single use","Boston",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","119","RES PARKING LOT","single use","Boston",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"361","Art Galleries","120","LUXURY APARTMENT","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","126","SUBSD HOUSING S-231D","single use","Boston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"101","Single Family Residential","127","SUBSD HOUSING S-202","single use","Boston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","128","CONDO APARTMENT","single use","Boston",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Old trailer park code, should now be 103","single use","Marshfield",NA,NA,NA,FALSE,40,0,"single",NA,NA,"0",NA,NA
+"302","Inns, Resorts, or Tourist Homes","107","Inn Res 3 Rm","single use","Salem",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"404","Research and Development facilities","1001","Planned Development","single use","Nantucket",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","1070","Cooperative M01","single use","Nantucket",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","1073","Cooperative Waterfront M01","single use","Nantucket",NA,NA,NA,FALSE,26,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","107V","Coopertive Waterfront M00","single use","Nantucket",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"132","Undevelopable Residential Land","1333","Unbuildable Waterfront PF Wet","single use","Nantucket",NA,NA,NA,FALSE,29,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Holbrook",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"361","Art Galleries","110","Apartment","single use","Stoughton",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","110","Trailer Park","single use","Erving",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"104","Two-Family Residential","0133","TWO FAM MDL-94","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",FALSE,TRUE,"0",NA,NA
+"106","Accessory Land with Improvement","013V","IMPUTED - VACANT LAND -DEV","single use","Petersham",FALSE,FALSE,FALSE,FALSE,26,0,"mixed",TRUE,TRUE,"0",NA,NA
+"123","Residence Halls or Dormitories","0173","Residence, Chapter 61A, Farm Building","single use","Northfield",FALSE,FALSE,FALSE,FALSE,37,0,"mixed",FALSE,TRUE,"0",NA,NA
+"123","Residence Halls or Dormitories","0176","Residence, Chapter 61 Agriculture, Chapter 61 Forest","single use","Northfield",FALSE,FALSE,FALSE,FALSE,52,0,"mixed",FALSE,TRUE,"0",NA,NA
+"106","Accessory Land with Improvement","0171","RES ACLNDV","single use","Gloucester",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",FALSE,TRUE,"0",NA,NA
+"104","Two-Family Residential","0181","61B-TWO FAM
+61B-TWO FAM
+","single use","Gloucester",FALSE,FALSE,FALSE,FALSE,26,0,"mixed",FALSE,TRUE,"0",NA,NA
+"106","Accessory Land with Improvement","0182","61B-RES ACLNUD","single use","Gloucester",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",FALSE,TRUE,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","0187","Residential, Agricultural","single use","Lanesborough",FALSE,FALSE,FALSE,FALSE,25,0,"mixed",FALSE,TRUE,"0",NA,NA
+"361","Art Galleries","013H","RES PART MU","single use","Barnstable",FALSE,FALSE,FALSE,FALSE,11,0,"mixed",TRUE,TRUE,"0",NA,NA
+"101","Single Family Residential","0146","101 Single Family, 601 Forest Land & 431 Cell Tower","single use","Belchertown",FALSE,FALSE,FALSE,FALSE,51,0,"mixed",FALSE,TRUE,"0",NA,NA
+"106","Accessory Land with Improvement","013V","vacant land","single use","Monson",FALSE,FALSE,FALSE,FALSE,11,0,"mixed",TRUE,TRUE,"0",NA,NA
+"361","Art Galleries","013C","Apartment GD","single use","Westfield",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",TRUE,TRUE,"0",NA,NA
+"104","Two-Family Residential","0171","CH61A Two Family","single use","Rowley",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",FALSE,TRUE,"0",NA,NA
+"106","Accessory Land with Improvement","0172","CH61A Outbuilding","single use","Rowley",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",FALSE,TRUE,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","0137","Residential, Commercial","single use","Townsend",FALSE,FALSE,FALSE,FALSE,23,0,"mixed",FALSE,TRUE,"0",NA,NA
+"104","Two-Family Residential","010C","TWO FAM M94","single use","Marion",FALSE,FALSE,FALSE,FALSE,11,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Fam  MDL-94","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010J","TWO FAMILY  MDL-94","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010L","TWO FAMILY  MDL-96","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010V","SINGLE FAM MDL R","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","0107","SINGLE FAM RETREAT","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","0108","Single Fam MDL-94","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","SINGLE FAM MDL-94","single use","Gloucester",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010J","TWO FAMILY MDL-94","single use","Gloucester",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Fam  MDL-94","single use","Newburyport",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010J","Two Family  MDL-94","single use","Newburyport",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"105","Three-Family Residential","010Z","THREE FAM  MDL-94","single use","Newburyport",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Family MDL","single use","Otis",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010R","Two Family MDL","single use","Otis",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010C","Two Family MDL","single use","Acton",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010I","SINGLE FAM  MDL-96","single use","West Springfield",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010V","SINGLE FAM MDL R","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Fam  MDL-94","single use","Holden",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010C","Two Family MDL-94","single use","Dedham",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"112","Apartments with More than Eight Units","011J","APT OVER 8 MDL-94","single use","Clinton",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","0108","Res - 61B","single use","Hamilton",FALSE,FALSE,FALSE,FALSE,9,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010J","Two Family M-94","single use","Walpole",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"112","Apartments with More than Eight Units","011J","Apts Over 8 M-9","single use","Walpole",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","010V","Mobile Hom","single use","Auburn",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Fam  MDL-94","single use","Auburn",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","Single Family M94","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"109","Multiple Houses on one parcel","010K","Multiple Houses M96","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",NA,NA,"0",NA,NA
+"102","Residential Condominium","012O","Condo Dorm M06","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","010C","Office Bldg","single use","Westfield",FALSE,FALSE,FALSE,FALSE,11,0,"mixed",NA,NA,"0",NA,NA
+"361","Art Galleries","011C","Apartment GD","single use","Westfield",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","IMPUTED - Single Family","single use","Stockbridge",FALSE,FALSE,FALSE,FALSE,23,0,"mixed",NA,NA,"0",NA,NA
+"361","Art Galleries","011C","IMPUTED - Apartment","single use","Stockbridge",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","010C","SINGLE FAM M94","single use","Taunton",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","010J","TWO FAMILY M94","single use","Taunton",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"105","Three-Family Residential","010Z","THREE FAM M94","single use","Taunton",FALSE,FALSE,FALSE,FALSE,13,0,"mixed",NA,NA,"0",NA,NA
+"290","Wet land, scrub land, rock land (classified as Open Space)","2920","WET LAND, SCRUB LAND","single use","Carver",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"290","Wet land, scrub land, rock land (classified as Open Space)","2920","WET LAND, SCRUB LAND","single use","Westport",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","292","Chapter 61A Lands","single use","Sturbridge",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","2920","CH61A NON PRODUCTIVE WETLAND","single use","Sturbridge",NA,NA,NA,FALSE,28,0,"single",NA,NA,"0",NA,NA
+"290","Wet land, scrub land, rock land (classified as Open Space)","2920","WET LAND, SCRUB LAND","single use","Dennis",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","292","Chap 61A (agricultural) chaptered waste land","single use","Whately",NA,NA,NA,FALSE,44,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","200","Open Space","single use","Wellesley",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"104","Two-Family Residential","026","RC: TWO RES UNITS","single use","Boston",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"105","Three-Family Residential","027","RC: THREE RES UNITS","single use","Boston",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",NA,NA,"0",NA,NA
+"109","Multiple Houses on one parcel","3030","COTTAGE COLONY","single use","Chatham",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC LD COM","single use","Swansea",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","303","Commercial Misc","single use","Bellingham",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accessory Commercial Land","single use","Marion",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","319","Commercial","single use","Orange",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","344","Commercial","single use","Orange",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","3030","MOBILE HOME PARK","single use","Orange",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Office Space","single use","Holliston",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Commercial, Office","single use","Westborough",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Acc Ld Com","single use","Hingham",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3430","Commercial","single use","Hingham",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"335","Car Wash Facilities","3070","ASSIT CARE","single use","Middleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"335","Car Wash Facilities","307V","ASSIT CARE","single use","Middleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","OFFICE BLD MDL-01","single use","Middleborough",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"324","Supermarkets (in excess of 10,000 sq. ft.)","394","BOG RES EXCESS","single use","Middleborough",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3990","COMMERCIAL","single use","Carver",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"340","General Office Buildings","343","General Office","single use","Ashland",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Acc Com Lnd","single use","Mattapoisett",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"306","Care and Treatment Facilities - designed and used on a transient basis, including half-way houses and similar facilities","303","Commercial, Transient Group Quarters","single use","North Adams",NA,NA,NA,FALSE,36,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","345","Commercial","single use","Montague",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","344","Office Building, Other","single use","Montague",NA,NA,NA,TRUE,22,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3430","Office Building","single use","Brewster",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC LND COM","single use","Wrentham",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3030","Assessory land commercial","single use","Northbridge",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Office Buildings","single use","Cohasset",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","344","Office Buildings","single use","Cohasset",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC COM LND","single use","Blackstone",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3450","Class A Office","single use","Norwood",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accompany Commercial Land","single use","Norwood",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accessory Commercial Land","single use","Hanover",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","3030","MOBILE HOME PARK","single use","Westport",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"502","Domestic Business Corporations or a Foreign Corporation, as defined in Ch. 63, Sec.30","3430","3430","single use","Westport",NA,NA,NA,FALSE,4,0,"single",NA,NA,"0",NA,NA
+"109","Multiple Houses on one parcel","3030","Cottage Colony","single use","Oak Bluffs",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","343","IMPUTED - Commercial","single use","Lancaster",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC COM LND","single use","Millbury",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","3395","Job Shop(s)","single use","Millbury",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3430","Office Building","single use","Bridgewater",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3990","Other Commercial","single use","Bridgewater",NA,NA,NA,TRUE,16,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC COM LD","single use","Easton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","303","IMPUTED - Vacant Commercial","single use","New Bedford",NA,NA,NA,FALSE,27,0,"single",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","329","BILLBOARD","single use","Cambridge",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","346","INV-OFFICE","single use","Cambridge",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","3030","Mobile Home Park","single use","Ludlow",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","319","Commercial","single use","Otis",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accessory Land Commercial","single use","East Brookfield",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"352","Day Care Centers, Adult (see also Code 140)","303","IMPUTED - Commercial Day Spa","single use","Lanesborough",NA,NA,NA,FALSE,28,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","303","Commercial Accessory Land","single use","Franklin",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Commercial Office Space","single use","Adams",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"335","Car Wash Facilities","3070","ASSIT CARE","single use","Chelmsford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"335","Car Wash Facilities","307V","ASSIT CARE","single use","Chelmsford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3450","Gen Office Bldg","single use","Truro",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACCLND COM","single use","Attleboro",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACCLND Commercial","single use","Sharon",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC COM LD","single use","Avon",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"340","General Office Buildings","343","IMPUTED - Commercial General Office Buildings","single use","Topsfield",NA,NA,NA,FALSE,45,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Medical Office Buildings","single use","Randolph",NA,NA,NA,FALSE,24,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3430","Office","single use","Rockland",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3440","Office","single use","Rockland",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3390","Service Shop (like tire & brake shop)","single use","Barnstable",NA,NA,NA,FALSE,37,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACC COM LND","single use","Southbridge",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","303A","ACC COM LND","single use","Quincy",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"311","Bottled Gas and Propane Gas Tanks","3390","GAS MART","single use","Quincy",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","343","Commercial","single use","Edgartown",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3940","IMPUTED - Commercial","single use","Edgartown",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","327","Commercial","single use","Westford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","344","Commercial","single use","Westford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","399","Commercial","single use","Westford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3430","Office Building","single use","Hanson",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3450","OFFICE LAB  MDL-94","single use","Lexington",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","345I","OFFICE LAB  MDL-96","single use","Lexington",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"335","Car Wash Facilities","3070","Assit Care","single use","Amherst",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","343","Commercial, Other","single use","North Andover",NA,NA,NA,TRUE,17,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","303","COMMERCIAL","single use","Brookline",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3030","Commercial Land","single use","Millis",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"952","Auxiliary use - Storage, Barns, etc... (Charitable Org.)","308","RETAIL STORAGE","single use","Boston",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"326","Eating and Drinking Establishments - restaurants, diners, fast food establishments, bars, nightclubs","328","FAST FOOD RESTAURANT","single use","Boston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","OFFICE 1-2 STORY","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","344","OFFICE 3-9 STORY","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","345","OFFICE: CLASS B","single use","Boston",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","346","OFFICE:  CLASS B+","single use","Boston",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","347","OFFICE: CLASS A-","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","348","OFFICE: TOWER CLASS A","single use","Boston",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"960","Church, Mosque, Synagogue, Temple, etc...","379","CHURCH, SYNAGOGUE","single use","Boston",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"388","Other Outdoor facilities - e.g. driving ranges, miniature golf, baseball batting ranges, etc... (not Ch. 61B)","395","AIR FREIGHT TERMINAL","single use","Boston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"952","Auxiliary use - Storage, Barns, etc... (Charitable Org.)","396","HANGAR: STORAGE, MAINT","single use","Boston",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accessory Commercial Land","single use","Mansfield",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","303","ACC COM LND","single use","Marshfield",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","Accessory Commercial Land","single use","Kingston",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"315","Piers, Wharves, Docks, and related facilities that are used for storage and transit of goods","303","Property in Transition","single use","Wellesley",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"305","Private Hospitals","3280","Private Club","single use","Nantucket",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"374","Health Spas","3290","Health Club","single use","Nantucket",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3030","IMPUTED - Commercial","single use","Tisbury",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","3030","Commercial Land (""commercial rellnd"")","single use","Plainville",NA,NA,NA,FALSE,37,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","343","Office Building","single use","West Tisbury",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"356","Miscellaneous Public Services - professional membership organizations, business associations, etc","357","Public Sevice Properties","single use","West Tisbury",NA,NA,NA,FALSE,24,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","3430","IMPUTED - Office Building","single use","West Tisbury",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"356","Miscellaneous Public Services - professional membership organizations, business associations, etc","3570","IMPUTED - Public Service Properties","single use","West Tisbury",NA,NA,NA,FALSE,35,0,"single",NA,NA,"0",NA,NA
+"960","Church, Mosque, Synagogue, Temple, etc...","303","Church","single use","Everett",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","343","Commercial, Industrial","single use","Stoughton",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","344","Commercial, Industrial","single use","Stoughton",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","3030","ACCLND COM","single use","Taunton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","0303","ACC COM LD","single use","Marion",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",FALSE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD M01","single use","Marion",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034I","OFFICE BLD  MDL-96","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD  MDL-01","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",TRUE,TRUE,"0",NA,NA
+"332","Auto Repair Facilities","031R","AUTO S S&S","single use","Palmer",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",TRUE,TRUE,"0",NA,NA
+"311","Bottled Gas and Propane Gas Tanks","034R","GAS ST SRV","single use","Palmer",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034I","OFFICE MDL-96 C","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE MDL-01 C","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034V","OFFICE MDL-00 C","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","0343","OFFICE BLD MDL-01","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",FALSE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD M-01","single use","Rehoboth",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"283","Golfing - areas of land arranged as a golf course (Ch. 61B, classified as Open Space)","038R","GOLF CRSE M-01","single use","Rehoboth",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034I","OFFICE BLDG MDL -96","single use","Hanover",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD M01","single use","Millbury",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD MDL-01","single use","Easton",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",TRUE,TRUE,"0",NA,NA
+"310","Tanks Holding Fuel and Oil Products for Retail Distribution, either Above Ground or Underground","038C","Campground MDL","single use","Otis",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034C","Office Bld Mdl-94","single use","Otis",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034I","OFFICE MDL-96 C","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE MDL-01 C","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034V","OFFICE MDL-00 C","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","0345","Office Building","single use","Truro",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",FALSE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","Office Bld MDL - 01","single use","Attleboro",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","Office Building MDL-01","single use","Sharon",FALSE,FALSE,FALSE,FALSE,22,0,"mixed",TRUE,TRUE,"0",NA,NA
+"283","Golfing - areas of land arranged as a golf course (Ch. 61B, classified as Open Space)","038C","GOLF CRSE MDL","single use","Boylston",FALSE,FALSE,FALSE,FALSE,13,0,"mixed",TRUE,TRUE,"0",NA,NA
+"283","Golfing - areas of land arranged as a golf course (Ch. 61B, classified as Open Space)","038I","GOLF CRSE MDL","single use","Boylston",FALSE,FALSE,FALSE,FALSE,13,0,"mixed",TRUE,TRUE,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","031I","Prime Commercial","single use","Boylston",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","Office Building MDL","single use","Mansfield",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","OFFICE BLD M-01","single use","Walpole",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",TRUE,TRUE,"0",NA,NA
+"316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","031I","Mommercial Warehouse M96","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,24,0,"mixed",TRUE,TRUE,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","031J","Commercial Greenhouse M94","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,25,0,"mixed",TRUE,TRUE,"0",NA,NA
+"316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","031V","Commercial Warehouse M00","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,24,0,"mixed",TRUE,TRUE,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","031Z","Commercial Greenhouse M96","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,25,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","034R","Office Building M01","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",TRUE,TRUE,"0",NA,NA
+"971","Utility Authority - Electric, Light, Sewer, Water","031C","Light Indust","single use","Westfield",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",TRUE,TRUE,"0",NA,NA
+"716","Necessary related land-farm roads, ponds, land under farm buildings (Ch. 61A, not classified as Open Space)","031V","FARM BLDGS MDL-00","single use","Westfield",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",TRUE,TRUE,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","033S","Service Shop M95","single use","Swansea",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",NA,NA,"0",NA,NA
+"332","Auto Repair Facilities","033R","AUTO REPAIR M01","single use","Marion",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"355","Funeral Homes","035I","FUNERAL HM  MDL-96","single use","Chelsea",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"355","Funeral Homes","035I","FUNERAL HM MDL C","single use","Middleborough",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",NA,NA,"0",NA,NA
+"355","Funeral Homes","035R","FUNERAL HM M-01","single use","Northbridge",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"355","Funeral Homes","035R","FUNERAL HM MDL-01","single use","Easton",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"355","Funeral Homes","035I","FUNERAL HM MDL C","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,16,0,"mixed",NA,NA,"0",NA,NA
+"311","Bottled Gas and Propane Gas Tanks","033R","Gas St SRV MDL - 01","single use","Attleboro",FALSE,FALSE,FALSE,FALSE,19,0,"mixed",NA,NA,"0",NA,NA
+"104","Two-Family Residential","032R","Two Family","single use","Somerville",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"332","Auto Repair Facilities","033I","Auto Repr","single use","Amherst",FALSE,FALSE,FALSE,FALSE,9,0,"mixed",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","033J","Job Shop","single use","Millis",FALSE,FALSE,FALSE,FALSE,8,0,"mixed",NA,NA,"0",NA,NA
+"332","Auto Repair Facilities","033I","Auto Repair M96","single use","Nantucket",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","039","Commercial Exempt","single use","Revere",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"505","Machinery, Poles, Wires, and Underground Conduits, Wires and Pipes of all Telephone and Telegraph Cos., per Comm. Of Rev","405","Industrial Property","single use","Holliston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"432","Cable TV Transmitting Facilities","435","Submarine Cable Terminus","single use","Lynn",NA,NA,NA,FALSE,24,0,"single",NA,NA,"0",NA,NA
+"371","Ice Skating Rinks/Facilities","436","Internet Service Provider","single use","Lynn",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","4095","IND JOB SHOP","single use","Northbridge",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"114","Affordable Housing Units (Greater than 50% of the units qualify)","4050","4050","single use","Westport",NA,NA,NA,FALSE,4,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","4095","Ind Job Shop(s)","single use","Millbury",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","4495","JOB SHOP(S)","single use","Barnstable",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"402","Office Building - part of manufacturing operation","4060","LAB OFFICE","single use","Lexington",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"321","Facilities providing building materials, hardware and farm equip, heating, hardware, plumbing, lumber supplies and equip","406","COMPUTER EQUIP BLDG","single use","Boston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","407","MACHINE SHOP (SMALL)","single use","Boston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"422","Electrical Plant","408","NEWSPAPER PLANT","single use","Boston",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","414","FOOD PROCESS PLANT","single use","Boston",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"422","Electrical Plant","415","BOTTLING PLANT","single use","Boston",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"400","Buildings for manufacturing operations","416","CANNERY","single use","Boston",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"317","Farm Buildings - barns, silo, utility shed, etc","417","DAIRY","single use","Boston",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"431","Telephone Relay Towers; Cell Towers","437","CELL CARRIER","single use","Boston",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"109","Multiple Houses on one parcel","438","TELECOM EQUIP (MULTIPLE)","single use","Boston",NA,NA,NA,FALSE,24,0,"single",NA,NA,"0",NA,NA
+"341","Bank Buildings","439","BANK ATM","single use","Boston",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","465","COM BILLBOARD","single use","Boston",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","0417","Quarry & Vacant buildable lot","single use","Goshen",FALSE,FALSE,FALSE,FALSE,29,0,"mixed",FALSE,TRUE,"0",NA,NA
+"971","Utility Authority - Electric, Light, Sewer, Water","040C","Light Indust","single use","Westfield",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",TRUE,TRUE,"0",NA,NA
+"361","Art Galleries","0490","PARTIALLY TAXABLE","single use","Worcester",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"433","Radio, Television Transmission Facilities","049","Owned by town, part leased to private radio station","single use","Milford",FALSE,FALSE,FALSE,FALSE,51,0,"mixed",NA,NA,"0",NA,NA
+"114","Affordable Housing Units (Greater than 50% of the units qualify)","5000","5000","single use","Westport",NA,NA,NA,FALSE,4,0,"single",NA,NA,"0",NA,NA
+"114","Affordable Housing Units (Greater than 50% of the units qualify)","5070","5070","single use","Westport",NA,NA,NA,FALSE,4,0,"single",NA,NA,"0",NA,NA
+"114","Affordable Housing Units (Greater than 50% of the units qualify)","5090","5090","single use","Westport",NA,NA,NA,FALSE,4,0,"single",NA,NA,"0",NA,NA
+"505","Machinery, Poles, Wires, and Underground Conduits, Wires and Pipes of all Telephone and Telegraph Cos., per Comm. Of Rev","5000","PERSONAL PROPERTY","single use","Dennis",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","5101","SECOND HOME","single use","Dennis",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","5102","SECOND HOME","single use","Dennis",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","5104","SECOND HOME","single use","Dennis",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"103","Mobile Home (includes mobile home park land)","5105","SECOND HOME","single use","Dennis",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Marion",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","CH61 FORESTRY","single use","Swansea",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","610","Forest (Ch.61)","single use","Concord",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest C61","single use","Groton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Palmer",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Pelham",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","IMPUTED - Forest C61","single use","Hubbardston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","610","IMPUTED - Vacant Forested Residential","single use","Duxbury",NA,NA,NA,FALSE,37,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Wareham",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Chapter 61A Forest Land","single use","Abington",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Middleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","CH61 FOREST","single use","Carver",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Newburyport",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","6100","C61 Ten Yr","single use","Plympton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","610","FOREST C61","single use","North Attleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","North Attleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest Chapter Land","single use","Wales",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","6100","Chapter 61 Land","single use","Shutesbury",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","614","Ch 61","single use","Williamsburg",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","617","Ch 61","single use","Williamsburg",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","641","Ch 61","single use","Williamsburg",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","671","Ch 61","single use","Williamsburg",NA,NA,NA,FALSE,5,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","forest land","single use","Millbury",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Agricultural Chapter Land","single use","Ludlow",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Paxton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6000","Chapter 61 (Forestry)","single use","New Marlborough",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Leominster",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Chelmsford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forestry, Chapter 61","single use","Granby",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","610I","Forest C61 - Improved","single use","Granby",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","670","C61 TEN YR","single use","Rochester",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","610V","Forestry plan","single use","Sterling",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest C61","single use","Amherst",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Dedham",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forestry Ch. 61","single use","Lunenburg",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest C61","single use","Hamilton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest C61","single use","Kingston",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","CH 61 FOREST V","single use","Athol",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest Land (Chapter)","single use","Templeton",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","Forest","single use","Plainville",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","FOREST C61","single use","Spencer",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","6100","C61 10yr","single use","Phillipston",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","6100","IMPUTED - Forest C61","single use","West Boylston",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","7000","61A FF","single use","Marion",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Marion",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","7999","61 A EF
+","single use","Swansea",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Chapter 61-Non-productive Land","single use","Charlemont",NA,NA,NA,FALSE,30,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLND","single use","Groton",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","722","Wasteland","single use","Great Barrington",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Non-productive Agriculture (Ch. 61A)","single use","West Newbury",NA,NA,NA,FALSE,36,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","IMPUTED - Non-Protected Wetland","single use","Ashby",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","722","Wasteland","single use","Duxbury",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Non productive Chapterland","single use","Fitchburg",NA,NA,NA,FALSE,26,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Middleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","Chapter Code - Wet Land","single use","Ashburnham",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Newburyport",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Rehoboth",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Easthampton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","IMPUTED - Non-Productive Forest Land","single use","Savoy",NA,NA,NA,FALSE,36,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","NONPRWETLD","single use","North Attleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","North Attleborough",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Non productive, chapter land","single use","Greenfield",NA,NA,NA,FALSE,28,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7221","Ch61a non productive wetland","single use","Southampton",NA,NA,NA,FALSE,28,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7222","Ch61a non productive wetland","single use","Southampton",NA,NA,NA,FALSE,28,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","non-productive wet land","single use","Southampton",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","722","NonProd","single use","Blandford",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","7220","61A","single use","Norwell",NA,NA,NA,FALSE,3,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","722","Imputed - Other Agricultural","single use","Uxbridge",NA,NA,NA,TRUE,28,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","741","Ch 61A","single use","Williamsburg",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","IMPUTED - NONPRWETLD","single use","South Hadley",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","single use","Amesbury",NA,NA,NA,FALSE,71,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Easton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","Wet land, scrub land, rock land","single use","Boxford",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"716","Necessary related land-farm roads, ponds, land under farm buildings (Ch. 61A, not classified as Open Space)","7220","NEC RELATED LAND","single use","Ludlow",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","Non Profit Wetland","single use","Montgomery",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","722","No Active Code","single use","Lanesborough",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Acton",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","IMPUTED - NONPRWETLD","single use","New Marlborough",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","non-productive wetland","single use","Leominster",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Chelmsford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","NONPRWETLD","single use","Chelmsford",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Agricultural Non-Productive Wasteland","single use","Stow",NA,NA,NA,FALSE,37,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","Non productive wetland","single use","Topsfield",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","7000","61A ff (front feet)","single use","Rutland",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Non-productive land","single use","Granville",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","7220","Nonprnecld","single use","Lakeville",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Chapter 61A. Non-productive wood.","single use","Warren",NA,NA,NA,FALSE,33,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","Wetland","single use","Dudley",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","Non Productive Wetland","single use","Dudley",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","NONPRODUCTIVE","single use","Rochester",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7010","Productive Land","single use","Hanson",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722V","Non Productive agricultural","single use","Sterling",NA,NA,NA,FALSE,27,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","Wet land, scrub land, rock land","single use","North Andover",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","Non Productive Wetlands","single use","Millis",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Chapter 61a Nonproductive Land","single use","Richmond",NA,NA,NA,FALSE,30,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLN","single use","Kingston",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","722","Wetlands, Rockland","single use","Wellesley",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"716","Necessary related land-farm roads, ponds, land under farm buildings (Ch. 61A, not classified as Open Space)","722","Non-productive farmland","single use","Middleton",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"714","Orchards - pears, apples, grape vineyards, etc... (Ch. 61A, not classified as Open Space)","709","maple products","single use","Worthington",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","7220","NONPRWETLD","single use","Westfield",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","7220","Non productive wetlands","single use","Spencer",NA,NA,NA,FALSE,23,0,"single",NA,NA,"0",NA,NA
+"210","Non-Productive Agricultural Land (non-Chap61(A) part of operating farm or forest)","7000","IMPUTED - Agricultural","single use","West Tisbury",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"717","Productive Woodland (Ch. 61A, not classified as Open Space, with a Forest Management Plan); woodlots ","722","Chapter 61A non-productive land","single use","Lincoln",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","722","Wasteland","single use","Framingham",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPRWETLD","single use","Marion",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPRWETLD","single use","Newburyport",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPRWETLD","single use","Rehoboth",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPROWETLD","single use","Chelmsford",FALSE,FALSE,FALSE,FALSE,11,0,"mixed",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPRWETLD","single use","Norfolk",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"720","Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)","0722","NONPRWETLD","single use","Grafton",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","800","Chapter 61B Recreation Land","single use","Barre",NA,NA,NA,FALSE,27,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","Chapter 61B Recreation Land","single use","Barre",NA,NA,NA,FALSE,27,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","8000","OPEN SPACE CHAPTER 61B
+","single use","Hadley",NA,NA,NA,FALSE,24,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","CH61B REC","single use","Carver",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","Chapter 61B Code","single use","Ashburnham",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Land","single use","Gosnold",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Chapter Land","single use","Wales",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","Chapter 61B","single use","Shutesbury",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","recreational (only)","single use","Southampton",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","800","Ch 61B","single use","Williamsburg",NA,NA,NA,FALSE,6,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Chapter 61B Recreational Land","single use","Holland",NA,NA,NA,FALSE,29,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","RECREATIONAL","single use","Westport",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Land (Ch. 61B, not classified as Open Space)","single use","Amesbury",NA,NA,NA,FALSE,57,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800","Recreational Land (Ch. 61B, not classified as Open Space)","single use","Amesbury",NA,NA,NA,FALSE,57,0,"single",NA,NA,"0",NA,NA
+"340","General Office Buildings","8000","General Recreation - Other","single use","Boxford",NA,NA,NA,TRUE,26,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Land","single use","Ludlow",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800","Chapter 61B recreational land","single use","Acushnet",NA,NA,NA,FALSE,29,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","8000","Vacant Land","single use","Paxton",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Chapter 61B - Recreational land","single use","Southbridge",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational, Chapter 61B","single use","Granby",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800R","Recreational - Residential, Chapter 61B","single use","Granby",NA,NA,NA,FALSE,39,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800V","Recreational - Vacant, Chapter 61B","single use","Granby",NA,NA,NA,FALSE,34,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","8000","Recreaction, Other","single use","Edgartown",NA,NA,NA,TRUE,18,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Land","single use","Dudley",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","Chapter 61B","single use","Rochester",NA,NA,NA,FALSE,11,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800","Recreational","single use","Westford",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Chapter land Recreational","single use","Sterling",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","Ch61 B Recreation","single use","Lunenburg",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","800","Chapter Land listed as Recreational","single use","Northampton",NA,NA,NA,FALSE,35,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","IMPUTED - Recreational","single use","Athol",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","8000","Recreational Property - Chapter 61B","single use","Templeton",NA,NA,NA,FALSE,35,0,"single",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","831","Recreation, some Commercial","single use","Pembroke",NA,NA,NA,FALSE,27,0,"single",NA,NA,"0",NA,NA
+"261","All Land designated under Chapter 61 (classified as Open Space)","8000","recreation land (Chapter 61B Land)","single use","Longmeadow",NA,NA,NA,FALSE,34,0,"single",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","0800","Recreational","single use","Southwick",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",NA,NA,"0",NA,NA
+"804","Boating - areas for recreational boating and supporting land facilities (Ch. 61B, not classified as Open Space)","0800","IMPUTED - Recreational","single use","Granby",FALSE,FALSE,FALSE,FALSE,22,0,"mixed",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Marion",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","999","EXEMPT CODE FOR CONDO UNITS NOT YET BUILT BUT SPLIT OUT FROM MOTHER PARCEL","single use","Upton",NA,NA,NA,TRUE,74,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909R","Religious - Res","single use","Shrewsbury",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"970","Housing Authority","976","Neighborhood Development Associates improved (non-profit subsidiary of housing authority)","single use","Lynn",NA,NA,NA,FALSE,89,0,"single",NA,NA,"0",NA,NA
+"970","Housing Authority","977","Neighborhood Development Associates vacant (non-profit subsidiary of housing authority)","single use","Lynn",NA,NA,NA,FALSE,87,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Middleborough",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","9490","Condo Mapping","single use","Carver",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"996","Other, Non-Taxable Condominium Common Land","999","non-taxable split accounts","single use","Ashland",NA,NA,NA,FALSE,26,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","Religous Organization","single use","Ashburnham",NA,NA,NA,FALSE,21,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS  MDL-00","single use","Newburyport",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909C","RELIGIOUS  MDL-94","single use","Newburyport",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909I","RELIGIOUS  MDL-96","single use","Newburyport",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909R","RELIGIOUS  MDL-01","single use","Newburyport",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","976V","EXEMPT VACANT LAND","single use","Worcester",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909","IMPUTED - RELIGIOUS","single use","North Adams",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS  MDL-96","single use","Easthampton",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909V","RELIGIOUS  MDL-00","single use","Easthampton",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"961","Rectory or Parsonage","9090","Parsonage","single use","Gosnold",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909","RELIGIOUS","single use","North Attleborough",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","North Attleborough",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"958","Recreation, Active Use (Charitable Org.)","999","INACTIVE","single use","Waltham",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","exempt, religious","single use","Southampton",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"337","Parking Lots - a commercial open parking lot for motor vehicles","998","Next FY Lots","single use","Andover",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","999","Condo - NOT Built","single use","Andover",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"953","Cemeteries (Charitable Org.)","909C","IMPUTED - Church owned Cemetery","single use","South Hadley",NA,NA,NA,FALSE,31,0,"single",NA,NA,"0",NA,NA
+"337","Parking Lots - a commercial open parking lot for motor vehicles","948","Pilot Tax Agreement","single use","Charlton",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"388","Other Outdoor facilities - e.g. driving ranges, miniature golf, baseball batting ranges, etc... (not Ch. 61B)","909","IMPUTED - MA Clean Energy","single use","New Bedford",NA,NA,NA,FALSE,25,0,"single",NA,NA,"0",NA,NA
+"996","Other, Non-Taxable Condominium Common Land","999","Town Unaccepted, Nontaxable Right of Way Parcel","single use","Oxford",NA,NA,NA,FALSE,47,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS MDL","single use","Acton",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909V","RELIGIOUS MDL-","single use","Acton",NA,NA,NA,FALSE,14,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909C","RELIGIOUS MDL","single use","Acton",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","909","Municipal-owned vacant","single use","Peabody",NA,NA,NA,FALSE,22,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","963","Religious - Vacant or Accessory Land","single use","Franklin",NA,NA,NA,FALSE,36,0,"single",NA,NA,"0",NA,NA
+"996","Other, Non-Taxable Condominium Common Land","998","Condominium Common Land - Class 4 Industrial, Exempt","single use","Franklin",NA,NA,NA,FALSE,52,0,"single",NA,NA,"0",NA,NA
+"996","Other, Non-Taxable Condominium Common Land","999","Condominium Common Land - Class 9 Exempt","single use","Franklin",NA,NA,NA,FALSE,40,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Tewksbury",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9691","RELIG VACANT","single use","West Springfield",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9690","RELIG VACANT","single use","West Springfield",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS  MDL-00","single use","West Springfield",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Chelmsford",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909C","RELIGIOUS","single use","Chelmsford",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Attleboro",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","Religous","single use","Woburn",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"305","Private Hospitals","949","Educational, Private","single use","Sandwich",NA,NA,NA,FALSE,20,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","969","Religious Group","single use","Sandwich",NA,NA,NA,FALSE,15,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909V","RELIGIOUS  MDL-00","single use","Agawam",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909","Religous","single use","Barnstable",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","Religious","single use","Granby",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Wilbraham",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909I","RELIGIOUS","single use","Wilbraham",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"956","Libraries, Museums (Charitable Org.)","976","Library","single use","Fall River",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Lexington",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","948","LAUNDRY FACILITY","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"928","Division of Capital Asset Management (DCAM) - Bureau of State Office Buildings (non-reimbursable)","965","GOVT OFFICE BLDG","single use","Boston",NA,NA,NA,FALSE,16,0,"single",NA,NA,"0",NA,NA
+"316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","968","WAREHOUSE","single use","Boston",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"940","Elementary Level (Educational Private)","976","SCHOOL (ELEMENTARY & HIGH SCHOOL)","single use","Boston",NA,NA,NA,FALSE,33,0,"single",NA,NA,"0",NA,NA
+"942","College or University (Educational Private)","977","COLLEGE (ACADEMIC)","single use","Boston",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"956","Libraries, Museums (Charitable Org.)","978","LIBRARY","single use","Boston",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"953","Cemeteries (Charitable Org.)","983","CEMETERY","single use","Boston",NA,NA,NA,FALSE,8,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","984","PUBLIC BEACH","single use","Boston",NA,NA,NA,FALSE,12,0,"single",NA,NA,"0",NA,NA
+"356","Miscellaneous Public Services - professional membership organizations, business associations, etc","986","OTHER PUBLIC LAND","single use","Boston",NA,NA,NA,TRUE,17,0,"single",NA,NA,"0",NA,NA
+"125","Other Congregate Housing (includes non-transient shared living arrangements)","987","EXM NON-PUBLIC LAND","single use","Boston",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Auburn",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909R","RELIGIOUS  MDL-01","single use","Auburn",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS","single use","Kingston",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909C","RELIGIOUS","single use","Kingston",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","964","Religious-Education","single use","Wellesley",NA,NA,NA,FALSE,19,0,"single",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","9771","Vacant,","single use","Gardner",NA,NA,NA,FALSE,7,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","EXEMPT - Religious","single use","Spencer",NA,NA,NA,FALSE,18,0,"single",NA,NA,"0",NA,NA
+"276","Necessary related land-farm roads, ponds, land under farm buildings (classified as Open Space)","9090","Railroads","single use","Holyoke",NA,NA,NA,FALSE,9,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","9990","Condo Land Exempt","single use","Holyoke",NA,NA,NA,FALSE,17,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","999","Condo land","single use","Holyoke",NA,NA,NA,FALSE,10,0,"single",NA,NA,"0",NA,NA
+"102","Residential Condominium","998","Condo parcel lots taxed to condo owners","single use","Lincoln",NA,NA,NA,FALSE,39,0,"single",NA,NA,"0",NA,NA
+"995","Other, Open Space","999","Open space taxed to owners of subdivision house lots","single use","Lincoln",NA,NA,NA,FALSE,52,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","9090","RELIGIOUS M94","single use","Yarmouth",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","909V","RELIGIOUS MOO","single use","Yarmouth",NA,NA,NA,FALSE,13,0,"single",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","0909","RELIGIOUS","single use","Marion",FALSE,FALSE,FALSE,FALSE,9,0,"mixed",NA,NA,"0",NA,NA
+"106","Accessory Land with Improvement","093","Vacant, Selectmen or City Council (Municipal) - Tax Title","single use","Tyngsborough",FALSE,FALSE,FALSE,FALSE,57,0,"mixed",NA,NA,"0",NA,NA
+"962","Other (Religious Org.)","0909","RELIGIOUS","single use","Newburyport",FALSE,FALSE,FALSE,FALSE,9,0,"mixed",NA,NA,"0",NA,NA
+"813","Public Non-Commercial Flying - areas for gliding or hand-gliding (Ch. 61B, not classified as Open Space)","093","Exempt, Commercial","single use","North Adams",FALSE,FALSE,FALSE,FALSE,18,0,"mixed",NA,NA,"0",NA,NA
+"928","Division of Capital Asset Management (DCAM) - Bureau of State Office Buildings (non-reimbursable)","091","Office Building","single use","Waltham",FALSE,FALSE,FALSE,FALSE,15,0,"mixed",NA,NA,"0",NA,NA
+"101","Single Family Residential","093","Housing, Oth","single use","Charlton",FALSE,FALSE,FALSE,FALSE,12,0,"mixed",NA,NA,"0",NA,NA
+"940","Elementary Level (Educational Private)","094","Elementary Level (Educational Private)","single use","Hopkinton",FALSE,FALSE,FALSE,FALSE,38,0,"mixed",NA,NA,"0",NA,NA
+"918","Dept. of Environmental Protection (DEP) - Low-level Radioactive Waste Management Board","094","Mass Highway Dept","single use","Randolph",FALSE,FALSE,FALSE,FALSE,17,0,"mixed",NA,NA,"0",NA,NA
+"928","Division of Capital Asset Management (DCAM) - Bureau of State Office Buildings (non-reimbursable)","093","OFFICE-PRO","single use","Milford",FALSE,FALSE,FALSE,FALSE,10,0,"mixed",NA,NA,"0",NA,NA
+"316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","094","WAREHOUSE","single use","Milford",FALSE,FALSE,FALSE,FALSE,9,0,"mixed",NA,NA,"0",NA,NA
+"928","Division of Capital Asset Management (DCAM) - Bureau of State Office Buildings (non-reimbursable)","093","Office-General","single use","Brookline",FALSE,FALSE,FALSE,FALSE,14,0,"mixed",NA,NA,"0",NA,NA
+"996","Other, Non-Taxable Condominium Common Land","091","MOSTLY EXEMPT - PORTION TAXABLE","single use","Ipswich",FALSE,FALSE,FALSE,FALSE,31,0,"mixed",NA,NA,"0",NA,NA
+"305","Private Hospitals","093","Charitable Services (Private)","single use","Melrose",FALSE,FALSE,FALSE,FALSE,29,0,"mixed",NA,NA,"0",NA,NA
+"UNDEFINED","UNDEFINED","1070","SFR/IN LAW",NA,"Marion",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","107","Residential, Multiple Use",NA,"Westborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","110","Residential, Multiple Use",NA,"Westborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","137","Mixed Use (Primarily Vacant Residential, some Agriculture)",NA,"West Newbury",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","178","Mixed Use (Primarily Residential, some Agriculture, some Forest)",NA,"West Newbury",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","107","Bed and breakfast (3 rooms or less)",NA,"Lynn",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1200","INN/B&B",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","120C","INN/B&B",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","120V","INN/B&B",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113","Other - Stores/Apt Com",NA,"Lowell",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"hopefully this doesn't happen","hopefully this doesn't happen."
+"UNDEFINED","UNDEFINED","137","Mixed Use (Primarily Residential, some Commercial)",NA,"Montague",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","173","Mixed Use (Primarily Residential, some Commercial)",NA,"Montague",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","187","Mixed Use (Primarily Residential, some Recreational)",NA,"Montague",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","PR RES COM",NA,"Blackstone",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","120","PR RES OPN",NA,"North Attleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","PRI RS C/I",NA,"North Attleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1070","SFR/INLAW",NA,"North Attleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","137","Residential/Commercial/Agricultural",NA,"Andover",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","160","RES AND CHAP 61",NA,"Westport",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","170","RES AND CHAP 61A",NA,"Westport",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","180","RES AND CHAP 61B",NA,"Westport",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1080","Accessory Land with Improvement",NA,"Amesbury",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","Mixed Use Res R",NA,"Sutton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","135","Mixed Use Res C",NA,"Sutton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","107","Single Family with Accessory Apartment",NA,"Hopkinton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","176","Mixed Use (Primarily Residential, some Forest and some Agriculture)",NA,"Pepperell",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","187","Mixed Use (Primarily Residential, some Chapter 61B and 61A)",NA,"Pepperell",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","137","Mixed Use (Primarily Residential, some Commercial and Chapter 61A)",NA,"Pepperell",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","167","Mixed use residential; chapter 61 and chapter 61A",NA,"Dunstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","176","Mixed use residential; chapter 61A and chapter 61",NA,"Dunstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","RESIDENTIAL USE",NA,"Newton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113C","Apartments with More than 100 Units",NA,"Newton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113","Apartments with More than 99 units",NA,"Newton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1130","Apartments with More than 99 units",NA,"Newton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113","APARTMENTS (9 or more units) with affordable units, and less than 50% are affordable",NA,"Franklin",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","Predom Res R",NA,"Westminster",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","135","Predom Res C",NA,"Westminster",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1070","Apartment/Outbuildings",NA,"Randolph",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","170","Residential with agricultural and/or horticultural use",NA,"Randolph",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1200","INN/B&B",NA,"Chelmsford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","120C","INN/B&B",NA,"Chelmsford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","120V","INN/B&B",NA,"Chelmsford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","170","Mixed use, Residential and Chapter 61A",NA,"Stow",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","160","Mixed-use Residential/Forestry",NA,"Stow",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","134","Primary residence w/Commercial or Industrial (Mixed use)",NA,"Barnstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","135","MU DOCKYARD RS",NA,"Barnstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","136","MU MARINA RES",NA,"Barnstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","170","61B-Recreation category and a 803-Natre Study use; Class Code 8030",NA,"Eastham",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","180","61A- Nursery category with a 719A: Agric/Horticultural use; Class Code 7190",NA,"Eastham",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1132","MULTI USE COMMERCIAL",NA,"Dennis",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","137","Mixed use, Residential/Commercial/Chapter 61A",NA,"Boxborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","135","RRI RES/COM",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","136","Predom Res C",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","161","Predom Res/600 R",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","170","Predom Res/700 V",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","171","Predom Res/700 R",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","180","Predom Res/800 V",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","181","Predom Res/800 R",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113","Mixed Use Comm",NA,"Medford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","129","RECTORY/CONVENT",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","160","Single Fam/Antique with Forestry Chapter Land",NA,"Kingston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","1070","Single Family Residential with In-Law Apartment",NA,"Plainville",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","138","MIXED USE & CH. 61B",NA,"Ipswich",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","113","Apartment with over 100 units",NA,"Framingham",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"010","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","394","Commercial Utilty Building/Shed",NA,"Fitchburg",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3030","Intentionally left blank by DOR- and we don't use this code.",NA,"Abington",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"hopefully this doesn't happen","hopefully this doesn't happen."
+"UNDEFINED","UNDEFINED","3094","APR WET",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","327","STORE/SHOP MDL-01",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","395","M/U DEV LAND MDL-00",NA,"Middleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","329","commercial/conventional",NA,"Littleton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","303","Mixed use commercial use, maybe commercial & residential but predominately commercial",NA,"Northbridge",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3284","OFFC/RETL",NA,"Northbridge",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3395","COM JOB SHP/GAR",NA,"Northbridge",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3270","Gas station with a food market",NA,"North Attleborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3940","APR land",NA,"Southampton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","347","Mixed Use - Agricultural/Horticultural, Nurseries, Wet land, scrub land, rock land (Ch. 61A, not classified as Open Space)",NA,"Hopkinton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","394","Com-YI/OB",NA,"New Bedford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3190","Mixed Use",NA,"Ludlow",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3390","gas with market",NA,"Randolph",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","345","Lab/R&D/Office",NA,"Watertown",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","3094","APR WET",NA,"Chelmsford",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","339O","Agricultural restricted property with orchards.",NA,"Stow",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","319","STRIP RETAIL/OFFICE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","320","RETAIL/WHLSALE/SERVICE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","327","RESTAURANT/LOUNGE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","329","BAR/TAVERN/PUB",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","394","UTILITY BLDG/SHED/HVAC",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","397","BUS/RAIL TERMINAL",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","394","IMPUTED - CHURCH/SYN",NA,"Colrain",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"030","Multiple Use (Primarily Commercial Some Other)"
+"UNDEFINED","UNDEFINED","490","EXMPT/TAXLAND",NA,"Worcester",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","4460","Associated Industrial land (vacant or with site improvements)",NA,"Barnstable",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","470","Mixed Predom I S",NA,"Dudley",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","415","Predom Ind R",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","470","Predom Ind/700",NA,"Grafton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","435","RADIO/TV STUDIO",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","436","STUDIO/REMOTE CONTR",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","444","YARD STORAGE/RENTAL",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","446","WATER/SEWER UTILITY",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","475","Elec Gen Plant/ Chapter Land",NA,"Kingston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"040","Multiple Use (Primarily Residential Some Other)"
+"UNDEFINED","UNDEFINED","5000","2ND HOME P/P",NA,"Carver",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"050","Multiple Use (Primarily Private Property Some Other)"
+"UNDEFINED","UNDEFINED","6100","Chapter land - special use - forestry land",NA,"Northbridge",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"060","Multiple Use (Primarily Ch. 61 Some Other)"
+"UNDEFINED","UNDEFINED","7000","CH61A AGR/HORT",NA,"Carver",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","7220","WET/SCRUB/ROCK",NA,"Carver",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","722P","NPR WOOD-P",NA,"Easthampton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","7220","WASTELND / NONPROD",NA,"Westport",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","722","Mixed use Chapter 61A Agricultural/Horticultural",NA,"Sherborn",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","730","61A/COMM",NA,"Rochester",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","7220","NON PR Wetland",NA,"Mansfield",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","722","IMPUTED - Nonpr Wetlands",NA,"West Brookfield",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","722","Non Product Wetland/Chpater Land",NA,"Kingston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"070","Multiple Use (Primarily Agriculture Some Other)"
+"UNDEFINED","UNDEFINED","8000","Chapter land - special use - recreational",NA,"Northbridge",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"080","Multiple Use (Primarily Recreation Some Other)"
+"UNDEFINED","UNDEFINED","999","Northborough assessor will be adding these records to their database and assigning proper use codes",NA,"Northborough",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","9771","Local Use Code Variation for tracking and administrative purposes, Same as ""9770"".",NA,"Chicopee",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","986","IMPUTED - RT/WAY",NA,"Dalton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","9090","EXEMPT/OTHER",NA,"Mashpee",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"hopefully this doesn't happen","hopefully this doesn't happen."
+"UNDEFINED","UNDEFINED","9090","Church owned vacant land and out buildings",NA,"South Hadley",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","909V","Church owned vacant land and out buildings",NA,"South Hadley",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","909R","Religous - Rectory / Parsonage",NA,"Wilbraham",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","998","City Park and Recreation",NA,"Fall River",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","949","STORAGE AREA/SUPPLIES",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","963","HVAC EQUIP/MFG BLDG",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","966","INDUSTRIAL/MFG BLDG",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","967","LOFT BLDG/COMMERCIAL USE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","969","BOAT REPAIR/STORAGE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","999","PARTIAL EXEMPT USE",NA,"Boston",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","909","IMPUTED - Primarily Exempt (Town of Bourne)",NA,"Bourne",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","9090","IMPUTED - Primarily Exempt (Town of Bourne)",NA,"Bourne",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"
+"UNDEFINED","UNDEFINED","909","Exempt, Multiple Use",NA,"Stoughton",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"090","Multiple Use (Primarily Exempt Some Other)"

@@ -1,0 +1,166 @@
+"xwalk_uc","MUNI.USE_CODE","MUNI.USE_CODE_underlying","MUNI.USE_DESC","STD.USE_CODE","STD.USE_DESC","mu.flag","td.mu.flag","muni_name","uk.flag","other","char_count","dls.dupes","matched","initial.use_type","muni.letter_flag","std.letter_flag"
+"000","0369","369","OTHER CULT","000","Other/Unknown",FALSE,FALSE,"Marion",TRUE,TRUE,10,FALSE,1,"mixed",FALSE,FALSE
+"UND","0316","316","IMPUTED - Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Groton",TRUE,TRUE,86,FALSE,1,"mixed",FALSE,TRUE
+"UND","0316","316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Hubbardston",TRUE,TRUE,76,FALSE,1,"mixed",FALSE,TRUE
+"000","013C","13C","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","0302","302","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","031R","31R","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","0343","343","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0712","712","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0716","716","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0717","717","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0718","718","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0132","132","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"UND","0316","316","Mixed Use - Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Barre",TRUE,TRUE,88,FALSE,1,"mixed",FALSE,TRUE
+"UND","0369","369","Mixed Use - Other Cultural and Entertainment Properties","UNDEFINED","UNDEFINED",TRUE,TRUE,"Barre",TRUE,TRUE,55,FALSE,1,"mixed",FALSE,TRUE
+"UND","0388","388","Mixed Use - Other Outdoor facilities - e.g. driving ranges, miniature golf, baseball batting ranges, etc... (not Ch. 61B)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Barre",TRUE,TRUE,121,FALSE,1,"mixed",FALSE,TRUE
+"UND","0316","316","Other Storage, Warehouse and Distribution facilities","UNDEFINED","UNDEFINED",FALSE,TRUE,"Wareham",TRUE,TRUE,52,FALSE,1,"mixed",FALSE,TRUE
+"000","0137","137","Other","000","Other/Unknown",FALSE,FALSE,"Sunderland",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0173","173","Other","000","Other/Unknown",FALSE,FALSE,"Sunderland",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0314","314","Other","000","Other/Unknown",FALSE,FALSE,"Sunderland",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0317","317","Other","000","Other/Unknown",FALSE,FALSE,"Sunderland",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"UND","0716","716","MIXED USE (PRIMARILY AGRICULTURE-OTHER LAND)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Hadley",TRUE,TRUE,44,FALSE,1,"mixed",FALSE,TRUE
+"000","0168","168","Unknown","000","Other/Unknown",FALSE,FALSE,"Goshen",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0418","418","Unknown","000","Other/Unknown",FALSE,FALSE,"Goshen",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0369","369","OTHER CULT","000","Other/Unknown",FALSE,FALSE,"Newburyport",TRUE,TRUE,10,FALSE,1,"mixed",FALSE,FALSE
+"000","013C","13C","Other","000","Other/Unknown",FALSE,FALSE,"Worcester",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","013M","13M","Other","000","Other/Unknown",FALSE,FALSE,"Worcester",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","031C","31C","Other","000","Other/Unknown",FALSE,FALSE,"Worcester",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","0186","186","Unknown","000","Other/Unknown",FALSE,FALSE,"Winchendon",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0137","137","Unknown","000","Other/Unknown",FALSE,FALSE,"Leicester",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0186","186","Unknown","000","Other/Unknown",FALSE,FALSE,"Leicester",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0318","318","Unknown","000","Other/Unknown",FALSE,FALSE,"Leicester",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"UND","0173","173","Mixed use Residential, Farming, Other Commercial Land","UNDEFINED","UNDEFINED",TRUE,FALSE,"Leicester",TRUE,TRUE,53,FALSE,1,"mixed",FALSE,TRUE
+"UND","013M","13M","OTHER - Mixed Use (Primarily Residential, some Commercial)","UNDEFINED","UNDEFINED",TRUE,FALSE,"North Attleborough",TRUE,TRUE,58,FALSE,1,"mixed",TRUE,TRUE
+"UND","0316","316","Other Storage, Warehouse and Distribution facilities (see also Industrial Code 401)","UNDEFINED","UNDEFINED",FALSE,TRUE,"Southwick",TRUE,TRUE,83,FALSE,1,"mixed",FALSE,TRUE
+"000","0388","388","Other Outdoor facilities- e.g., driving ranges, miniature golf, baseball batting ranges, etc..","000","Other/Unknown",FALSE,FALSE,"Southwick",TRUE,TRUE,94,FALSE,1,"mixed",FALSE,FALSE
+"000","0741","741","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0834","834","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0163","163","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0716","716","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","013C","13C","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,7,FALSE,1,"mixed",TRUE,FALSE
+"000","034R","34R","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,7,FALSE,1,"mixed",TRUE,FALSE
+"000","0342","342","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"UND","0316","316","Mixed Use (Primarily Other Storage, Warehouse, and Distribution facilities)","UNDEFINED","UNDEFINED",TRUE,TRUE,"South Hadley",TRUE,TRUE,75,FALSE,1,"mixed",FALSE,TRUE
+"000","0712","712","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0716","716","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0718","718","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0385","385","Unknown","000","Other/Unknown",FALSE,FALSE,"Holland",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"000","0137","137","Other","000","Other/Unknown",FALSE,FALSE,"Methuen",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"UND","0413","413","Other Mining/Quarry","UNDEFINED","UNDEFINED",FALSE,TRUE,"Pepperell",TRUE,TRUE,19,FALSE,1,"mixed",FALSE,TRUE
+"UND","0316","316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Acton",TRUE,TRUE,76,FALSE,1,"mixed",FALSE,TRUE
+"000","0317","317","Other","000","Other/Unknown",FALSE,FALSE,"Sudbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0136","136","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0137","137","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0139","139","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0164","164","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0167","167","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0173","173","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0178","178","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0183","183","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0186","186","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0318","318","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0673","673","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0713","713","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0731","731","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0763","763","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0863","863","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0418","418","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0186","186","Other","000","Other/Unknown",FALSE,FALSE,"Boxborough",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0471","471","Unknown","000","Other/Unknown",FALSE,FALSE,"Deerfield",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
+"UND","0316","316","IMPUTED - Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Medford",TRUE,TRUE,86,FALSE,1,"mixed",FALSE,TRUE
+"UND","0316","316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Kingston",TRUE,TRUE,76,FALSE,1,"mixed",FALSE,TRUE
+"000","013C","13C","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","0302","302","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0316","316","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0317","317","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0342","342","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","034R","34R","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",TRUE,FALSE
+"000","0361","361","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0362","362","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0386","386","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0313","313","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"UND","0377","377","MIXED USE OTHER INDOOR REC","UNDEFINED","UNDEFINED",TRUE,FALSE,"Athol",TRUE,TRUE,26,FALSE,1,"mixed",FALSE,TRUE
+"UND","0316","316","Other Storage, Warehouse and Distribution facilities","UNDEFINED","UNDEFINED",FALSE,TRUE,"Westfield",TRUE,TRUE,52,FALSE,1,"mixed",FALSE,TRUE
+"000","0173","173","Use code not known or nor provided","000","Other/Unknown",FALSE,FALSE,"West Bridgewater",TRUE,FALSE,34,FALSE,1,"mixed",FALSE,FALSE
+"000","0134","134","Other","000","Other/Unknown",FALSE,FALSE,"Gill",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0137","137","Other","000","Other/Unknown",FALSE,FALSE,"Gill",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0167","167","Other","000","Other/Unknown",FALSE,FALSE,"Gill",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"UND","0147","147","Other Mixed Use","UNDEFINED","UNDEFINED",TRUE,FALSE,"Ipswich",TRUE,TRUE,15,FALSE,1,"mixed",FALSE,TRUE
+"000","0316","316","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0318","318","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0434","434","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0715","715","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0176","176","Other","000","Other/Unknown",FALSE,FALSE,"Newbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0187","187","Other","000","Other/Unknown",FALSE,FALSE,"Newbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0167","167","Other","000","Other/Unknown",FALSE,FALSE,"New Ashford",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","0341","341","Other","000","Other/Unknown",FALSE,FALSE,"New Ashford",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
+"000","039","BLANK","Commercial-Other","000","Other/Unknown",FALSE,FALSE,"Danvers",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0334","334","IMPUTED - Mixed Use (Primarily Gas Service Station, Some Other Commercial)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Hubbardston",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0332","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0601","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0720","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0801","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0803","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0805","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","049C","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Worcester",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0390","390","Mixed use (accessory to commercial parcel or not specifically included in another class)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Rehoboth",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","010C","10C","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","010J","10J","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","010Z","10Z","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Use code not known or nor provided.","000","Other/Unknown",FALSE,FALSE,"Montague",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","039","BLANK","Use code not known or nor provided.","000","Other/Unknown",FALSE,FALSE,"Montague",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"UND","0601","601","IMPUTED - Mixed Use (Primarily Ch 61 Land, Some Unknown)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Wrentham",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"UND","0801","801","IMPUTED - Mixed Use (Primarily Recreational Land, Some Unknown)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Wrentham",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","094","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Leicester",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","039","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","094","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Greenfield",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","032R","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0332","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0104","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Norwell",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0601","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0803","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0101","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Holland",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0326","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Holland",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","IMPUTED - Other Motor Vehicles Sales and Services","UNDEFINED","UNDEFINED",FALSE,TRUE,"Holland",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","032I","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Sutton",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","011C","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Sutton",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","098","BLANK","Vacant, Selectmen or City Council, Other City or Town (Municipal)","000","Other/Unknown",FALSE,FALSE,"Hopkinton",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","MXD OTHER-AUTO","UNDEFINED","UNDEFINED",TRUE,FALSE,"Cambridge",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Other, Theater","000","Other/Unknown",FALSE,FALSE,"New Bedford",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","Other Motor Vehicles Sales and Services","UNDEFINED","UNDEFINED",FALSE,TRUE,"Otis",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0121","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Avon",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0326","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Avon",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","032Y","BLANK","Unknown - calling Jim Benoit","000","Other/Unknown",FALSE,FALSE,"Barnstable",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","039","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","091","BLANK","Other Charitable","000","Other/Unknown",FALSE,FALSE,"Fall River",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Other Charitable","000","Other/Unknown",FALSE,FALSE,"Fall River",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0101","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Sterling",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0103","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Sterling",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Unknown","000","Other/Unknown",FALSE,FALSE,"Malden",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","010C","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Walpole",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","Other Motor Vehicles Sales and Services","UNDEFINED","UNDEFINED",FALSE,TRUE,"Kingston",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0101","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0104","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0109","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","010J","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0111","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0322","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0326","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","032I","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0350","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0351","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","MIXED USE OTHER MVE SERVICE/STATION","UNDEFINED","UNDEFINED",TRUE,TRUE,"Athol",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","093","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Southborough",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","091","BLANK","Use code not known or nor provided","000","Other/Unknown",FALSE,FALSE,"West Bridgewater",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
+"000","0101","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0105","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0322","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0325","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0326","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0355","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","0601","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","097","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Newbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","091","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Newbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","012","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"New Ashford",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
