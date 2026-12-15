@@ -65,10 +65,10 @@ in.need.of.use_code <- c("airport", "ranch")
 
 # 3. - Multiple Use Terms
 # List of strings common to undefined Mixed Use use codes which indicate whether or not they are ACTUALLY Mixed Use, as opposed to misclassified single use.
-mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM", "Combo", "Combination")
+mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM", "Combo", "Combination", "MULTIUSE")
 
 # Create a secondary list of terms and symbols to indicate whether municipal specific land use codes could be mixed-use.
-td.mu.strings <- c("/", "\\\\", " and", " AND", " And", " with", " With", " WITH", " on", " On", " ON")
+td.mu.strings <- c("\\\\", " and", " AND", " And"," on", " On", " ON")
 
 # 4. - Create a list of terms to flag municipal specific land use codes with an unknown or unspecific use description.
 # Full list of "Other" and "Unknown" terms
@@ -875,7 +875,6 @@ unmatched_text <- comp |>
   count(word, sort = TRUE)
 
 # Some of these are just single uses mischaracterized as mixed use with a leading zero in the code
-
 
 # Filter for unmatched use codes and create diagnostic variables.
 unmatched <- comp |> filter(matched == 0)

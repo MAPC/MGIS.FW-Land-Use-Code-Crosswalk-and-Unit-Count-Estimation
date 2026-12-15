@@ -47,7 +47,7 @@
 "000","0718","718","Other","000","Other/Unknown",FALSE,FALSE,"South Hadley",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
 "000","0385","385","Unknown","000","Other/Unknown",FALSE,FALSE,"Holland",TRUE,FALSE,7,FALSE,1,"mixed",FALSE,FALSE
 "000","0137","137","Other","000","Other/Unknown",FALSE,FALSE,"Methuen",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
-"UND","0413","413","Other Mining/Quarry","UNDEFINED","UNDEFINED",FALSE,TRUE,"Pepperell",TRUE,TRUE,19,FALSE,1,"mixed",FALSE,TRUE
+"000","0413","413","Other Mining/Quarry","000","Other/Unknown",FALSE,FALSE,"Pepperell",TRUE,TRUE,19,FALSE,1,"mixed",FALSE,FALSE
 "UND","0316","316","Other Storage, Warehouse, and Distribution facilities (see also usecode 401)","UNDEFINED","UNDEFINED",TRUE,TRUE,"Acton",TRUE,TRUE,76,FALSE,1,"mixed",FALSE,TRUE
 "000","0317","317","Other","000","Other/Unknown",FALSE,FALSE,"Sudbury",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
 "000","0136","136","Other","000","Other/Unknown",FALSE,FALSE,"Belchertown",TRUE,TRUE,5,FALSE,1,"mixed",FALSE,FALSE
@@ -105,9 +105,9 @@
 "000","0805","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Duxbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","049C","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Worcester",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "UND","0390","390","Mixed use (accessory to commercial parcel or not specifically included in another class)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Rehoboth",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
-"UND","010C","10C","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
-"UND","010J","10J","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
-"UND","010Z","10Z","Other - Stores/Apt Com","UNDEFINED","UNDEFINED",FALSE,TRUE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","010C","BLANK","Other - Stores/Apt Com","000","Other/Unknown",FALSE,FALSE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","010J","BLANK","Other - Stores/Apt Com","000","Other/Unknown",FALSE,FALSE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"000","010Z","BLANK","Other - Stores/Apt Com","000","Other/Unknown",FALSE,FALSE,"Lowell",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","093","BLANK","Use code not known or nor provided.","000","Other/Unknown",FALSE,FALSE,"Montague",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
 "000","039","BLANK","Use code not known or nor provided.","000","Other/Unknown",FALSE,FALSE,"Montague",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
 "UND","0601","601","IMPUTED - Mixed Use (Primarily Ch 61 Land, Some Unknown)","UNDEFINED","UNDEFINED",TRUE,FALSE,"Wrentham",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
@@ -151,7 +151,7 @@
 "000","032I","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","0350","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","0351","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Tisbury",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
-"UND","0338","338","MIXED USE OTHER MVE SERVICE/STATION","UNDEFINED","UNDEFINED",TRUE,TRUE,"Athol",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
+"UND","0338","338","MIXED USE OTHER MVE SERVICE/STATION","UNDEFINED","UNDEFINED",TRUE,FALSE,"Athol",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","093","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Southborough",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
 "000","091","BLANK","Use code not known or nor provided","000","Other/Unknown",FALSE,FALSE,"West Bridgewater",TRUE,FALSE,NA,FALSE,0,"mixed",NA,NA
 "000","0101","BLANK","Other","000","Other/Unknown",FALSE,FALSE,"Georgetown",TRUE,TRUE,NA,FALSE,0,"mixed",NA,NA
