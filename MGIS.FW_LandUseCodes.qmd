@@ -65,7 +65,7 @@ in.need.of.use_code <- c("airport", "ranch")
 
 # 3. - Multiple Use Terms
 # List of strings common to undefined Mixed Use use codes which indicate whether or not they are ACTUALLY Mixed Use, as opposed to misclassified single use.
-mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM", "Combo", "Combination", "MULTIUSE")
+mu.strings <- c("Mixed", "mixed", "MIXED", "mixedj", "mix", "Mix", "MIX", "MXD", "mxd", "MU ", "Mu ", "mu ", "primary", "Primary", "primarily", "Primarily","PR ", "Pr ", "pr ",  "PRI ", "pri ", "Pri ", "PRI- ", "pri- ", "Pri- ", "-use", "-Use", "-USE", " use", " USE", " Use", "predom", "Predom", "PREDOM", "Combo", "Combination")
 
 # Create a secondary list of terms and symbols to indicate whether municipal specific land use codes could be mixed-use.
 td.mu.strings <- c("\\\\", " and", " AND", " And"," on", " On", " ON")
@@ -2873,7 +2873,10 @@ dls.dupes_tbl <- read.csv(here(paste0("02_Data/Processed/DLS.Duplicates_tbl_SU_.
 # 5.2 Combine Land Use Code Crosswalks
 ```{r}
 # Combine single and mixed use crosswalks
-luc_xwalk <- bind_rows(su.matched.luc_xwalk, su.unmatched.luc_xwalk, mxu.luc_xwalk, std_uc.append)
+luc_xwalk.full <- bind_rows(su.matched.luc_xwalk, su.unmatched.luc_xwalk, mxu.luc_xwalk, std_uc.append)
+# Combine single and mixed use crosswalks for Production LUC Crosswalk 
+luc_xwalk.production <- bind_rows(su.matched.luc_xwalk, su.unmatched.luc_xwalk, mxu.luc_xwalk, std_uc.append) |> 
+  select(MUNI.USE_CODE, MUNI.USE_DESC, STD.USE_CODE, STD.USE_DESC, muni_name)
 # Combine Codes in Need of Review
 review_xwalk <- bind_rows(matched_ukuk_tbl, unmatched_uk_tbl, mu_uk_tbl, dls.dupes_tbl)
 ```
@@ -2883,21 +2886,21 @@ review_xwalk <- bind_rows(matched_ukuk_tbl, unmatched_uk_tbl, mu_uk_tbl, dls.dup
 # Save finished land use code crosswalk as .csv, .xlsx, and .RDS file
 # Save Copy for Internal Review
 write.csv(
-  luc_xwalk,
-  here(paste0("04_Output/Internal/MAPC.LUC_xwalk_.",q,"_",yr,"_",version,".csv")),
+  luc_xwalk.full,
+  here(paste0("04_Output/Internal/MAPC.LUC_xwalk.full_.",q,"_",yr,"_",version,".csv")),
   row.names = FALSE
 )
 
-write_rds(luc_xwalk, here(paste0("04_Output/Internal/MAPC.LUC_xwalk_.",q,"_",yr,"_",version,".rds")))
+write_rds(luc_xwalk.full, here(paste0("04_Output/Internal/MAPC.LUC_xwalk.full_.",q,"_",yr,"_",version,".rds")))
 
 # Save Copy for External Review
 write.csv(
-  luc_xwalk,
+  luc_xwalk.production,
   here(paste0("04_Output/External/MAPC.LUC_xwalk_.",q,"_",yr,"_",version,".csv")),
   row.names = FALSE
 )
 
-write_rds(luc_xwalk, here(paste0("04_Output/External/MAPC.LUC_xwalk_.",q,"_",yr,"_",version,".rds")))
+write_rds(luc_xwalk.production, here(paste0("04_Output/External/MAPC.LUC_xwalk_.",q,"_",yr,"_",version,".rds")))
 
 # Save finished review codes table
 # Save Copy for Internal Review
